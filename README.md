@@ -17,12 +17,12 @@ KPI Tracking
   * Breakdown by Gender and Race
   * Admission status:Admitted vs Not Admitted
 
-* 🏥Operational Analysis
+ 🏥Operational Analysis
   * Department-wise referral trends
   * Patient satisfaction distribution
   * Wait time impact on service delivery
 
-* Interactive Filtering
+ Interactive Filtering
   * Admission Date
   * Age Group
   * Admission Status
@@ -51,6 +51,3 @@ This project demonstrates how healthcare data can be transformed into meaningful
 * Improve patient care quality
 * Enhance hospital efficiency
 * Enable data-driven decision-making
-
----
- a star!
